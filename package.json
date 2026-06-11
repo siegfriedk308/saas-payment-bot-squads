@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "run": "npx tsx bot.ts"
+    "run": "npx tsx bot.ts",
+    "squads": "npx tsx squads.ts"
   },
   "keywords": [],
   "author": "",

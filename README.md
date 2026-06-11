@@ -5,12 +5,6 @@ plus a **Squads mode** for validators that operate from a
 [Squads](https://squads.so) multisig and therefore can't put a `PRIVATE_KEY`
 in GitHub secrets. See [Squads mode](#squads-mode-multisigs) below.
 
-> Note: the GitHub Actions workflow from the upstream repo lives in
-> `.github/workflows-disabled/` here, so nothing runs automatically in this
-> repo. If you want the automated single-wallet bot, use the upstream repo —
-> Squads mode is run manually by design (a multisig has to collect signatures
-> anyway).
-
 This bot automates the payment of your SaaS invoices. To set it up, do the following:
 
 1. Fork this repo
